@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeatschem-hub.github.io/yeats-chemical/sitemap.xml
